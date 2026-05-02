@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VELOUR — Beauty & Fashion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/public/css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">VEL<span>OUR</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#newsletter" class="nav-cta">Shop Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text reveal-left">
+        <div class="hero-tag">New Collection 2025</div>
+        <h1>Redefine Your <em>Beauty Story</em></h1>
+        <p class="hero-desc">Luxury cosmetics and fashion crafted for the modern woman who dares to be unforgettable.</p>
+        <div class="hero-btns">
+          <a href="#products" class="btn-primary">Explore Collection</a>
+          <a href="#about" class="btn-outline">Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-num">50K+</div><div class="stat-label">Happy Clients</div></div>
+          <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Products</div></div>
+          <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Awards</div></div>
+        </div>
+      </div>
+      <div class="hero-image reveal-right">
+        <div class="hero-img-frame">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80" alt="Makeup Model"/>
+          <div class="hero-badge"><span>★4.9</span><span>Rated</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-item">Luxury Beauty <span>✦</span></div>
+      <div class="marquee-item">Premium Fashion <span>✦</span></div>
+      <div class="marquee-item">Cruelty Free <span>✦</span></div>
+      <div class="marquee-item">Vegan Formula <span>✦</span></div>
+      <div class="marquee-item">Award Winning <span>✦</span></div>
+      <div class="marquee-item">Luxury Beauty <span>✦</span></div>
+      <div class="marquee-item">Premium Fashion <span>✦</span></div>
+      <div class="marquee-item">Cruelty Free <span>✦</span></div>
+      <div class="marquee-item">Vegan Formula <span>✦</span></div>
+      <div class="marquee-item">Award Winning <span>✦</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-images reveal-left">
+        <img class="about-img-1" src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&q=80" alt="Beauty"/>
+        <img class="about-img-2" src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80" alt="Makeup"/>
+        <div class="about-accent"></div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">Beauty That <em>Speaks</em> For Itself</h2>
+        <p>VELOUR was born from a vision to redefine luxury beauty — where science meets artistry, and every product tells a story of elegance and confidence.</p>
+        <p>Our collections are designed for women who refuse to compromise, blending the finest ingredients with sophisticated aesthetics that last all day.</p>
+        <div class="about-features">
+          <div class="feature">
+            <div class="feature-icon">🌿</div>
+            <div class="feature-text"><h4>100% Vegan</h4><p>Clean, ethical ingredients only</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">✨</div>
+            <div class="feature-text"><h4>Long-Lasting</h4><p>24-hour wear formula</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🏆</div>
+            <div class="feature-text"><h4>Award Winning</h4><p>12 beauty industry awards</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">💎</div>
+            <div class="feature-text"><h4>Luxury Finish</h4><p>Premium quality guaranteed</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="products-header reveal">
+      <div>
+        <div class="section-label">Featured Products</div>
+        <h2 class="section-title">Our <em>Bestsellers</em></h2>
+      </div>
+      <a href="#" class="btn-outline">View All</a>
+    </div>
+    <div class="products-grid" id="products-grid">
+  <!-- product display -->
+    </div>
+  </section>
+
+  <!-- COLLECTION BANNER -->
+  <div class="collection-banner" id="collection">
+    <div class="banner-inner">
+      <div class="banner-text reveal-left">
+        <div class="section-label">SS 2025</div>
+        <h2 class="section-title">The <em>Crimson</em> Fashion Drop</h2>
+        <p>Step into the season with our most daring fashion collection yet — curated pieces that command attention and inspire confidence.</p>
+        <a href="#" class="btn-gold">Shop The Drop</a>
+      </div>
+      <div class="banner-grid reveal-right">
+        <div class="banner-img">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=300&q=80" alt="Fashion"/>
+        </div>
+        <div class="banner-img">
+          <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=300&q=80" alt="Fashion"/>
+        </div>
+        <div class="banner-img">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=300&q=80" alt="Fashion"/>
+        </div>
+        <div class="banner-img">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=300&q=80" alt="Fashion"/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-inner">
+      <div class="testimonials-header reveal">
+        <div class="section-label" style="justify-content:center;">What They Say</div>
+        <h2 class="section-title">Loved by <em>Thousands</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"VELOUR completely transformed my makeup routine. The foundation is unbelievably smooth and lasts all day without touch-ups. I'm obsessed."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt=""/></div>
+            <div><div class="author-name">Sofia Marchetti</div><div class="author-role">Beauty Influencer</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The fashion collection is absolutely stunning. Every piece is crafted with such attention to detail — I get compliments every time I wear VELOUR."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt=""/></div>
+            <div><div class="author-name">Amara Okafor</div><div class="author-role">Fashion Stylist</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"As someone with sensitive skin, finding makeup that actually works was a struggle — until VELOUR. The vegan formula is a game changer."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&q=80" alt=""/></div>
+            <div><div class="author-name">Isabelle Chen</div><div class="author-role">Skincare Blogger</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter-inner reveal">
+      <div class="section-label" style="justify-content:center;color:var(--gold);">Stay Connected</div>
+      <h2>Get <em>Exclusive</em> Offers</h2>
+      <p>Join the VELOUR inner circle for early access to launches, beauty tips, and members-only discounts.</p>
+      <div class="nl-form">
+        <input type="email" placeholder="Your email address"/>
+        <button>Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-name">VEL<span>OUR</span></div>
+        <p>Luxury beauty and fashion for the bold, the graceful, and the extraordinary woman.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Makeup</a></li>
+          <li><a href="#">Skincare</a></li>
+          <li><a href="#">Fashion</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VELOUR Beauty & Fashion. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">ig</a>
+        <a href="#">tw</a>
+        <a href="#">fb</a>
+        <a href="#">yt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./public/js/render.js"></script>
+  <script src="./public/js/main.js">
+  </script>
+</body>
+</html>
